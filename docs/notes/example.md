@@ -9,7 +9,7 @@ Write a brief summary of the topic here.
 ## Details
 
 - Replace this content with whatever you want to document.
-- Create more `.md` files in `docs/notes/` and register them in `mkdocs.yml`.
+- Create more `.md` files in `docs/notes/` and register them in `zensical.toml`.
 
 !!! info "Tip"
-    You can rename the `Notes` tab in `mkdocs.yml` to anything you like (for example `Projects`, `Wiki`, or `Guides`).
+    You can rename the `Notes` tab in `zensical.toml` to anything you like (for example `Projects`, `Wiki`, or `Guides`).

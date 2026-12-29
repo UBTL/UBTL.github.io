@@ -1,0 +1,66 @@
+[project]
+site_name = "UBTL Docs"
+site_description = "Personal wiki and documentation site"
+site_url = "https://ubtl.github.io/"
+repo_url = "https://github.com/UBTL/UBTL.github.io"
+repo_name = "UBTL/UBTL.github.io"
+edit_uri = "edit/main/docs/"
+
+nav = [
+    { "Home" = "index.md" },
+    { "Guide" = [
+        { "How to Edit This Site" = "guide/editing.md" },
+        { "Markdown Cheat Sheet" = "guide/markdown.md" },
+    ] },
+    { "Notes" = [
+        { "Example Note" = "notes/example.md" },
+    ] },
+]
+
+[project.theme]
+variant = "modern"
+language = "en"
+features = [
+    "navigation.instant",
+    "navigation.tabs",
+    "navigation.sections",
+    "navigation.top",
+    "navigation.footer",
+    "search.highlight",
+    "content.code.copy",
+    "content.action.edit",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+
+[project.markdown_extensions.toc]
+permalink = true
+
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.superfences]
+[project.markdown_extensions.pymdownx.inlinehilite]
+
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+line_spans = "__span"
+pygments_lang_class = true
+
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
